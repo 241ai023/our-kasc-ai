@@ -1,0 +1,12 @@
+# Environment variables (NEVER commit secrets)
+.env
+*.env
+
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+
+# Node / React
+frontend/node_modules/
+frontend/dist/

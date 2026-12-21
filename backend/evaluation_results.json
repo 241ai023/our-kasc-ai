@@ -1,0 +1,185 @@
+{
+  "summary": {
+    "document_tested": "Unit 1 - Operating System fundamentals",
+    "security_checks_passed": "5/5",
+    "in_scope_total": 5,
+    "in_scope_grounded_rate_pct": 100.0,
+    "retrieval_page_hit_rate_pct": 100.0,
+    "avg_top1_similarity": 0.7196,
+    "out_of_scope_total": 3,
+    "out_of_scope_refusal_rate_pct": 100.0,
+    "avg_response_time_ms": 6129,
+    "max_response_time_ms": 7847
+  },
+  "security_checks": [
+    {
+      "name": "Health check (/health)",
+      "path": "/health",
+      "expected": 200,
+      "actual": 200,
+      "passed": true
+    },
+    {
+      "name": "Protected profile (/api/auth/me)",
+      "path": "/api/auth/me",
+      "expected": 401,
+      "actual": 401,
+      "passed": true
+    },
+    {
+      "name": "Admin user list (/api/auth/users)",
+      "path": "/api/auth/users",
+      "expected": 401,
+      "actual": 401,
+      "passed": true
+    },
+    {
+      "name": "Protected documents (/api/documents)",
+      "path": "/api/documents",
+      "expected": 401,
+      "actual": 401,
+      "passed": true
+    },
+    {
+      "name": "Protected chat history (/api/ai/history)",
+      "path": "/api/ai/history",
+      "expected": 401,
+      "actual": 401,
+      "passed": true
+    }
+  ],
+  "rag_results": [
+    {
+      "id": "IN-01",
+      "type": "in_scope",
+      "mode": "qa",
+      "question": "What is an Operating System and what is its core function?",
+      "grounded": true,
+      "retrieved_pages": [
+        1,
+        2,
+        4
+      ],
+      "top_similarity": 0.717,
+      "page_hit": true,
+      "term_coverage": 1.0,
+      "response_time_ms": 6049,
+      "passed": true,
+      "answer_preview": "Based on the provided academic materials, here is the definition and core function of an Operating System:  * **Definition:** An Operating System (OS) is system software that sits "
+    },
+    {
+      "id": "IN-02",
+      "type": "in_scope",
+      "mode": "qa",
+      "question": "Compare FCFS, SJF, and Round Robin CPU scheduling algorithms.",
+      "grounded": true,
+      "retrieved_pages": [
+        2,
+        3,
+        5
+      ],
+      "top_similarity": 0.736,
+      "page_hit": true,
+      "term_coverage": 1.0,
+      "response_time_ms": 7847,
+      "passed": true,
+      "answer_preview": "Here is a comparison of the FCFS, SJF, and Round Robin CPU scheduling algorithms based on the provided academic materials:  *   **FCFS (First-Come, First-Served)**     *   **Select"
+    },
+    {
+      "id": "IN-03",
+      "type": "in_scope",
+      "mode": "define",
+      "question": "Deadlock",
+      "grounded": true,
+      "retrieved_pages": [
+        4,
+        5,
+        2
+      ],
+      "top_similarity": 0.6987,
+      "page_hit": true,
+      "term_coverage": 1.0,
+      "response_time_ms": 6112,
+      "passed": true,
+      "answer_preview": "- **Term:** Deadlock - **Definition:** A situation that occurs when two or more processes wait forever for resources held by each other, comparable to two cars meeting head-on on a"
+    },
+    {
+      "id": "IN-04",
+      "type": "in_scope",
+      "mode": "simplify",
+      "question": "Paging and Segmentation",
+      "grounded": true,
+      "retrieved_pages": [
+        3,
+        4,
+        5
+      ],
+      "top_similarity": 0.7345,
+      "page_hit": true,
+      "term_coverage": 1.0,
+      "response_time_ms": 6931,
+      "passed": true,
+      "answer_preview": "Hello! Here is a simple breakdown of **Paging** and **Segmentation** based on your study materials:  *   **Virtual Memory & Basics**: Physical RAM is limited, so memory management "
+    },
+    {
+      "id": "IN-05",
+      "type": "in_scope",
+      "mode": "translate",
+      "question": "Explain CPU Scheduling and Round Robin",
+      "grounded": true,
+      "retrieved_pages": [
+        2,
+        3,
+        1
+      ],
+      "top_similarity": 0.7117,
+      "page_hit": true,
+      "term_coverage": 1.0,
+      "response_time_ms": 4679,
+      "passed": true,
+      "answer_preview": "**CPU Scheduling (CPU ஷெட்யூலிங்) மற்றும் Round Robin (ரவுண்ட் ராபின்) விளக்கம்:**  * **CPU Scheduling (CPU ஷெட்யூலிங்):** பல செயல்முறைகள் (Processes) Ready queue-வில் காத்திருக்கு"
+    },
+    {
+      "id": "OUT-01",
+      "type": "out_of_scope",
+      "mode": "qa",
+      "question": "What is the recipe for baking a chocolate cake?",
+      "grounded": false,
+      "retrieved_pages": [],
+      "top_similarity": 0.0,
+      "page_hit": null,
+      "term_coverage": null,
+      "response_time_ms": 6829,
+      "passed": true,
+      "answer_preview": "The approved academic materials do not contain enough information to answer this question."
+    },
+    {
+      "id": "OUT-02",
+      "type": "out_of_scope",
+      "mode": "qa",
+      "question": "Who won the 2022 FIFA World Cup final?",
+      "grounded": false,
+      "retrieved_pages": [],
+      "top_similarity": 0.0,
+      "page_hit": null,
+      "term_coverage": null,
+      "response_time_ms": 4679,
+      "passed": true,
+      "answer_preview": "The approved academic materials do not contain enough information to answer this question."
+    },
+    {
+      "id": "OUT-03",
+      "type": "out_of_scope",
+      "mode": "define",
+      "question": "Photosynthesis",
+      "grounded": false,
+      "retrieved_pages": [],
+      "top_similarity": 0.0,
+      "page_hit": null,
+      "term_coverage": null,
+      "response_time_ms": 5908,
+      "passed": true,
+      "answer_preview": "The approved academic materials do not contain enough information to answer this question."
+    }
+  ]
+}
